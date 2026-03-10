@@ -1,0 +1,113 @@
+body {
+  background-color: hsl(216, 12%, 8%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  font-family: 'Overpass', sans-serif; 
+}
+.card {
+  background-color: hsl(213, 19%, 18%); 
+  padding: 30px;
+  border-radius: 20px;
+  max-width: 400px;
+}
+.rating-list {
+  display: flex;
+  justify-content: space-between; 
+  list-style: none;
+  padding: 0;
+}
+
+.rating-list button {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%; 
+  border: none;
+  background-color: hsl(216, 12%, 24%);
+  color: hsl(217, 12%, 63%);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.rating-list button:hover {
+  background-color:  hsl(25, 97%, 53%); 
+  color: hsl(213, 19%, 18%) ;
+}
+
+
+.rating-list button:focus {
+  background-color:white ; 
+  color: hsl(213, 19%, 18%) ;
+}
+
+.submit-btn:hover {
+  background-color: white;
+  color: hsl(213, 19%, 18%);
+}
+.submit-btn {
+  background-color: hsl(25, 97%, 53%);
+  color: hsl(213, 19%, 18%);
+  width: 100%;
+  border: none;
+  padding: 12px;
+  border-radius: 25px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+h1 {
+  color: hsl(0, 0%, 100%); 
+}
+p {
+  color: hsl(217, 12%, 63%); 
+}
+.star-container {
+    background-color: hsl(216, 12%, 24%); 
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px; 
+}
+
+.star-container img {
+    width: 16px; 
+    height: 16px;
+}
+.thank-you-state {
+  display: none;
+  text-align: center; 
+ 
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  
+  
+
+
+}
+
+.thank-you-img {
+  margin-bottom: 30px;
+}
+
+.selection-badge {
+  background-color: hsl(213, 19%, 25%); 
+  color: hsl(25, 97%, 53%);             
+  padding: 5px 15px;
+  border-radius: 20px;
+  display: inline-block;               
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+.rating-list button.active {
+  background-color: hsl(25, 97%, 53%);
+  color: white;
+}
